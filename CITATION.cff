@@ -4,8 +4,10 @@ title: "Digital Public Sentiment and Participation Observatory (DSPPO)"
 version: "1.1.0-phase0"
 date-released: "2026-11-24"
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 repository-code: "https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory"
 license: "MIT"
 keywords:
@@ -14,3 +16,28 @@ keywords:
   - "regulatory-impact-assessment"
   - "sentiment-analysis"
   - "open-justice"
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13629285"
+    description: "Kaggle dataset: Judicial Public Issues Registry"
+  - type: doi
+    value: "10.34740/kaggle/ds/13629290"
+    description: "Kaggle dataset: PERMA Discourse Topic Aggregates"
+  - type: doi
+    value: "10.34740/kaggle/ds/13629292"
+    description: "Kaggle dataset: Judicial Service Accessibility Data"
+  - type: doi
+    value: "10.34740/kaggle/ds/13629293"
+    description: "Kaggle dataset: Judicial Stakeholder Participation"
+  - type: doi
+    value: "10.34740/kaggle/ds/13629297"
+    description: "Kaggle dataset: Judicial Regulatory Implementation"
+  - type: doi
+    value: "10.34740/kaggle/ds/13629300"
+    description: "Kaggle dataset: Ex-Post Judicial RIA Evidence"
+  - type: doi
+    value: "10.34740/kaggle/ds/13629305"
+    description: "Kaggle dataset: PERMA Regulatory Reform Dataset"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/digital-public-sentiment-participation-observatory"
+    description: "GitHub repository"
